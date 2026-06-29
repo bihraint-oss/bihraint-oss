@@ -1,67 +1,66 @@
-<!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&text=Chengze%20Gu&fontAlign=50&fontAlignY=35&desc=AI%20Systems%20%7C%20Agent%20Engineering%20%7C%20World%20Models&descAlign=50&descAlignY=55" alt="Chengze Gu - AI Systems, Agent Engineering, World Models" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=Chengze%20Gu&fontSize=44&fontAlign=50&fontAlignY=36&desc=AI%20Agents%20%7C%20Learning%20Systems%20%7C%20Multimodal%20Products&descAlign=50&descAlignY=58&animation=fadeIn&color=0:0ea5e9,100:22c55e&fontColor=ffffff" alt="Chengze Gu - AI Agents, Learning Systems, Multimodal Products" />
 </p>
 
-<!-- Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=760&lines=Building+AI+Agents+and+Learning+Systems;Exploring+Computer+Vision+and+3D+World+Models;Learning+in+Public+through+Open-source+Practice" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1100&center=true&vCenter=true&width=760&lines=Building+agentic+learning+systems;Turning+AI+ideas+into+runnable+product+loops;Practicing+open-source+architecture+in+public" alt="Building agentic learning systems" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-AI%20Agents-2563eb?style=flat-square" alt="Focus: AI Agents" />
+  <img src="https://img.shields.io/badge/Focus-AI%20Education-16a34a?style=flat-square" alt="Focus: AI Education" />
+  <img src="https://img.shields.io/badge/Stack-TypeScript%20%2B%20Python-7c3aed?style=flat-square" alt="Stack: TypeScript and Python" />
+  <img src="https://komarev.com/ghpvc/?username=bihraint-oss&style=flat-square&color=0ea5e9" alt="Profile views" />
 </p>
 
 ## Hi, I'm Chengze
 
-I'm an undergraduate AI student building practical systems around agents, learning products, and multimodal intelligence.
+I'm an undergraduate AI student building practical systems around agent engineering, AI education, and multimodal intelligence. I care about projects that can be inspected, run locally, and improved through clear feedback loops.
 
-Current focus:
+- Building **Evolith Town**, a private AI education prototype that connects assessment, generated courses, mentor conversations, peer agents, growth memory, and project-based learning.
+- Exploring agent tool use, workflow orchestration, memory design, computer vision, 3D perception, and world models.
+- Practicing full-stack AI product work with typed interfaces, reproducible demos, and readable architecture notes.
+- Keeping this profile honest: most active work is still private while the prototype stabilizes, and public repos will expand as pieces become reusable.
 
-- AI agent engineering, tool use, memory, and multi-agent workflows
-- Computer vision, 3D perception, and world models
-- Full-stack AI products with clean interfaces and reliable local demos
-- Open-source architecture practice and public technical writing
+## Current Build
 
-## What I'm Building
-
-**Evolith Town** is my current private prototype: an AI education platform that turns assessment, AI course generation, mentor conversations, peer agents, growth memory, and project-based learning into one connected learning town.
-
-The system is structured as a multi-service local-first app:
-
-- React + Vite town frontend
-- Fastify gateway for service orchestration
-- Assessment, course, mentor, peer, and growth-memory services
-- Project workshop with code execution and learning-event capture
-
-## Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,react,vite,nodejs,linux,docker,git,github,vscode,pytorch" alt="Python, TypeScript, React, Vite, Node.js, Linux, Docker, Git, GitHub, VS Code, PyTorch" />
-</p>
-
-## Areas I Care About
-
-| Area | What I practice |
+| Layer | What I'm working on |
 | --- | --- |
-| Agent systems | Tool calling, workflow orchestration, memory, evaluation |
-| AI education | Assessment loops, personalized learning paths, project-based learning |
-| Vision and 3D | Perception, representation learning, world-model research |
-| Product engineering | Frontend UX, backend APIs, local demos, developer workflows |
+| Learning experience | React + Vite town interface for assessment, courses, projects, and mentor flows |
+| Service orchestration | Fastify gateway with assessment, course, mentor, peer, and growth-memory services |
+| AI behavior | Tool use, memory loops, learning-event capture, and project-aware feedback |
+| Product quality | Local-first demos, clear handoff docs, and system boundaries that are easy to inspect |
 
-## GitHub Stats
+## Technical Map
+
+| Area | Current practice |
+| --- | --- |
+| Agent systems | Tool calling, workflow orchestration, memory, evaluation, multi-agent collaboration |
+| AI education | Assessment loops, personalized learning paths, project-based learning, mentor interaction |
+| Multimodal AI | Computer vision, 3D perception, representation learning, world-model research |
+| Product engineering | Frontend UX, backend APIs, service contracts, local developer workflows |
+
+## Toolbox
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bihraint-oss&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bihraint-oss&layout=compact&theme=transparent&hide_border=true" alt="Top languages" />
+  <img src="https://skillicons.dev/icons?i=python,ts,react,vite,nodejs,linux,docker,git,github,vscode,pytorch,fastapi" alt="Python, TypeScript, React, Vite, Node.js, Linux, Docker, Git, GitHub, VS Code, PyTorch, FastAPI" />
 </p>
 
-## Activity
+## GitHub Snapshot
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bihraint-oss&theme=github-compact&hide_border=true" alt="GitHub activity graph" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bihraint-oss&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats for bihraint-oss" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bihraint-oss&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top public languages for bihraint-oss" />
 </p>
 
-## Working Style
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bihraint-oss&theme=github-compact&hide_border=true&area=true" alt="GitHub activity graph for bihraint-oss" />
+</p>
 
-- Build small systems that can actually run
-- Keep architecture visible and explainable
-- Prefer typed interfaces, reproducible demos, and clear handoff docs
-- Learn in public, but keep private prototypes focused until they are ready
+## Working Principles
+
+- Make the smallest useful system run before expanding the architecture.
+- Keep agent behavior visible through prompts, tools, traces, and evaluation notes.
+- Prefer typed contracts and reproducible demos over vague screenshots.
+- Write down assumptions so future collaborators can understand the system quickly.
 
