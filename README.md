@@ -29,12 +29,35 @@ An exact full-tree benchmark for a concrete question: how much value can an agen
 
 The result is intentionally scoped to related-family simulated opponents and centralized simulator logs. It is not a claim about human players, no-limit hold'em, real-money profitability, or real-time assistance.
 
+### [TxCrashBench](https://github.com/bihraint-oss/txcrash-bench)
+
+[![CI](https://github.com/bihraint-oss/txcrash-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/bihraint-oss/txcrash-bench/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/bihraint-oss/txcrash-bench)](https://github.com/bihraint-oss/txcrash-bench/releases/tag/v0.1.0)
+
+A transactional tool-agent runtime benchmark for unknown outcomes, partial commits, compensation, schema drift, and process death—evaluated with hidden service ledgers and real `SIGKILL`/restart cuts.
+
+| Evidence | v0.1.0 |
+| --- | --- |
+| Domain | tool-agent reliability × transaction semantics × fault injection × crash recovery |
+| Baselines | retry-only, idempotent retry, journal reconciliation, durable saga, feature ablations, checkpoint replay |
+| Frozen evaluation | 3 fixed workflow templates; 192 parameterized task clusters; 5 predeclared paired seed repetitions; 12 profiles; 8 methods; **92,160 rows** |
+| Pre-specified result | `txagent` **5,760/5,760** vs durable saga **4,800/5,760** evaluator-approved outcomes: **+16.67 pp**, paired task-cluster bootstrap 95% CI **[+16.67, +16.67] pp** |
+| Decomposition | the full aggregate gap versus `durable_saga` came from item-level partial-commit recovery (**960/960 vs 0/960**); the other 5 forced families tied |
+| Process-crash result | 768 real `SIGKILL`/restart episodes; at the post-commit cut, `txagent` was crash-consistent **192/192** with **0/192** duplicates, while checkpoint replay was **0/192** crash-consistent with **192/192** duplicates |
+| Safety + clean path | **0/11,520** duplicate-irreversible `txagent` episodes (0/192 clusters; one-sided binomial 95% cluster upper bound 1.55%); `txagent` and `durable_saga` were both 100% clean with 4.00 mean calls |
+| Reproduction | `make reproduce-frozen`; exact run source tagged `frozen-v0.1-run`; release assets have archive-level SHA-256 checksums |
+
+[Result card](https://github.com/bihraint-oss/txcrash-bench/blob/v0.1.0/RESULTS.md) · [full report](https://github.com/bihraint-oss/txcrash-bench/blob/v0.1.0/artifacts/frozen-v0.1/REPORT.md) · [raw evidence](https://github.com/bihraint-oss/txcrash-bench/releases/tag/v0.1.0) · [protocol](https://github.com/bihraint-oss/txcrash-bench/blob/v0.1.0/docs/protocol.md)
+
+![Crash-consistency result](https://raw.githubusercontent.com/bihraint-oss/txcrash-bench/v0.1.0/artifacts/frozen-v0.1-crash/crash-results.png)
+
+The forced fault cells are deterministic coverage challenges, so the zero-width interval is not a production-reliability interval. `crash-consistent` is a benchmark-local predicate for this POSIX/SQLite matrix, not a general exactly-once claim.
+
 ## Research pipeline
 
 - **EventAlpha** — prospective Polymarket probability forecasting with event-time/ingest-time provenance, market-midpoint baselines, calibration, and cost-aware paper execution. No historical execution claim until a forward dataset is frozen.
-- **TxAgent** — transactional tool-agent reliability under timeouts, duplicate responses, partial success, schema drift, and delayed completion; evaluated on end-state success and duplicate side effects.
 
-These are research directions, not finished result claims. They become selected work only after their evaluation gates pass.
+This remains a research direction, not a finished result claim. It becomes selected work only after its evaluation gate passes.
 
 ## Current private build
 
