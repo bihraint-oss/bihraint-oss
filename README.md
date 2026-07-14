@@ -11,13 +11,13 @@ I'm an undergraduate AI student interested in multi-agent systems, evaluation, a
 [![CI](https://github.com/bihraint-oss/strategic-agent-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/bihraint-oss/strategic-agent-bench/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/bihraint-oss/strategic-agent-bench)](https://github.com/bihraint-oss/strategic-agent-bench/releases/tag/v0.1.0)
 
-An exact full-tree benchmark for a concrete question: how much value can an agent gain by learning a non-equilibrium opponent while keeping worst-case loss inside a declared budget?
+An exact full-tree benchmark for a concrete question: how much value can an agent gain by learning a non-equilibrium opponent while keeping its incremental security gap, measured relative to the same finite-iteration CFR+ reference, inside a declared budget?
 
 | Evidence | v0.1.0 |
 | --- | --- |
 | Domain | Bayesian opponent modeling × imperfect-information games × risk-bounded adaptation |
 | Baselines | finite-iteration CFR+, posterior best response, unrestricted oracle best response, privileged safe-oracle path |
-| Frozen evaluation | OpenSpiel Kuhn + Leduc; 8 pre-committed simulated opponent mixtures; both seats; 3 seeds; 3,072 rows |
+| Frozen evaluation | OpenSpiel Kuhn + Leduc; 8 synthetic opponent mixtures committed before evaluation; both seats; 3 seeds; 3,072 rows |
 | Learning result | 0→50 observations increased safe gain by **38.0%–75.5%** across **all four** pre-specified game × risk-budget cells |
 | Uncertainty | every paired opponent-clustered 95% CI for the absolute 0→50 change was above zero |
 | Safety | **0/768** `safe_posterior_br` budget violations under exact best-response tree evaluation |
@@ -47,4 +47,3 @@ These are research directions, not finished result claims. They become selected 
 - Report every pre-specified cell, negative result, runtime, limitation, and confidence interval.
 - Separate sampled learning data from exact or held-out evaluation.
 - Publish code, raw rows or traces, CI, checksums, and a versioned release.
-
