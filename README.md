@@ -1,66 +1,50 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=Chengze%20Gu&fontSize=44&fontAlign=50&fontAlignY=36&desc=AI%20Agents%20%7C%20Learning%20Systems%20%7C%20Multimodal%20Products&descAlign=50&descAlignY=58&animation=fadeIn&color=0:0ea5e9,100:22c55e&fontColor=ffffff" alt="Chengze Gu - AI Agents, Learning Systems, Multimodal Products" />
-</p>
+# Chengze Gu
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1100&center=true&vCenter=true&width=760&lines=Building+agentic+learning+systems;Turning+AI+ideas+into+runnable+product+loops;Practicing+open-source+architecture+in+public" alt="Building agentic learning systems" />
-</p>
+**Agents under uncertainty — measurable decision systems for partial information, distribution shift, and tool failure.**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-AI%20Agents-2563eb?style=flat-square" alt="Focus: AI Agents" />
-  <img src="https://img.shields.io/badge/Focus-AI%20Education-16a34a?style=flat-square" alt="Focus: AI Education" />
-  <img src="https://img.shields.io/badge/Stack-TypeScript%20%2B%20Python-7c3aed?style=flat-square" alt="Stack: TypeScript and Python" />
-  <img src="https://komarev.com/ghpvc/?username=bihraint-oss&style=flat-square&color=0ea5e9" alt="Profile views" />
-</p>
+I'm an undergraduate AI student interested in multi-agent systems, evaluation, and reliable agent infrastructure. I prefer projects with a frozen protocol, strong baselines, raw results, uncertainty estimates, and a command that reproduces the claim.
 
-## Hi, I'm Chengze
+## Selected work
 
-I'm an undergraduate AI student building practical systems around agent engineering, AI education, and multimodal intelligence. I care about projects that can be inspected, run locally, and improved through clear feedback loops.
+### [Strategic Agent Bench](https://github.com/bihraint-oss/strategic-agent-bench)
 
-- Building **Evolith Town**, a private AI education prototype that connects assessment, generated courses, mentor conversations, peer agents, growth memory, and project-based learning.
-- Exploring agent tool use, workflow orchestration, memory design, computer vision, 3D perception, and world models.
-- Practicing full-stack AI product work with typed interfaces, reproducible demos, and readable architecture notes.
-- Keeping this profile honest: most active work is still private while the prototype stabilizes, and public repos will expand as pieces become reusable.
+[![CI](https://github.com/bihraint-oss/strategic-agent-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/bihraint-oss/strategic-agent-bench/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/bihraint-oss/strategic-agent-bench)](https://github.com/bihraint-oss/strategic-agent-bench/releases/tag/v0.1.0)
 
-## Current Build
+An exact full-tree benchmark for a concrete question: how much value can an agent gain by learning a non-equilibrium opponent while keeping worst-case loss inside a declared budget?
 
-| Layer | What I'm working on |
+| Evidence | v0.1.0 |
 | --- | --- |
-| Learning experience | React + Vite town interface for assessment, courses, projects, and mentor flows |
-| Service orchestration | Fastify gateway with assessment, course, mentor, peer, and growth-memory services |
-| AI behavior | Tool use, memory loops, learning-event capture, and project-aware feedback |
-| Product quality | Local-first demos, clear handoff docs, and system boundaries that are easy to inspect |
+| Domain | Bayesian opponent modeling × imperfect-information games × risk-bounded adaptation |
+| Baselines | finite-iteration CFR+, posterior best response, unrestricted oracle best response, privileged safe-oracle path |
+| Frozen evaluation | OpenSpiel Kuhn + Leduc; 8 pre-committed simulated opponent mixtures; both seats; 3 seeds; 3,072 rows |
+| Learning result | 0→50 observations increased safe gain by **38.0%–75.5%** across **all four** pre-specified game × risk-budget cells |
+| Uncertainty | every paired opponent-clustered 95% CI for the absolute 0→50 change was above zero |
+| Safety | **0/768** `safe_posterior_br` budget violations under exact best-response tree evaluation |
+| Reproduction | `make reproduce-small`; exact run source tagged `frozen-v0.1-run` |
 
-## Technical Map
+[Full report](https://github.com/bihraint-oss/strategic-agent-bench/blob/v0.1.0/artifacts/frozen-v0.1/REPORT.md) · [raw results](https://github.com/bihraint-oss/strategic-agent-bench/releases/tag/v0.1.0) · [claim gate](https://github.com/bihraint-oss/strategic-agent-bench/blob/v0.1.0/CLAIM_GATE.md) · [protocol](https://github.com/bihraint-oss/strategic-agent-bench/blob/v0.1.0/docs/experiment_protocol.md)
 
-| Area | Current practice |
-| --- | --- |
-| Agent systems | Tool calling, workflow orchestration, memory, evaluation, multi-agent collaboration |
-| AI education | Assessment loops, personalized learning paths, project-based learning, mentor interaction |
-| Multimodal AI | Computer vision, 3D perception, representation learning, world-model research |
-| Product engineering | Frontend UX, backend APIs, service contracts, local developer workflows |
+![Safe gain versus opponent observations](https://raw.githubusercontent.com/bihraint-oss/strategic-agent-bench/v0.1.0/artifacts/frozen-v0.1/observations.png)
 
-## Toolbox
+The result is intentionally scoped to related-family simulated opponents and centralized simulator logs. It is not a claim about human players, no-limit hold'em, real-money profitability, or real-time assistance.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,react,vite,nodejs,linux,docker,git,github,vscode,pytorch,fastapi" alt="Python, TypeScript, React, Vite, Node.js, Linux, Docker, Git, GitHub, VS Code, PyTorch, FastAPI" />
-</p>
+## Research pipeline
 
-## GitHub Snapshot
+- **EventAlpha** — prospective Polymarket probability forecasting with event-time/ingest-time provenance, market-midpoint baselines, calibration, and cost-aware paper execution. No historical execution claim until a forward dataset is frozen.
+- **TxAgent** — transactional tool-agent reliability under timeouts, duplicate responses, partial success, schema drift, and delayed completion; evaluated on end-state success and duplicate side effects.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bihraint-oss&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub stats for bihraint-oss" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bihraint-oss&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top public languages for bihraint-oss" />
-</p>
+These are research directions, not finished result claims. They become selected work only after their evaluation gates pass.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bihraint-oss&theme=github-compact&hide_border=true&area=true" alt="GitHub activity graph for bihraint-oss" />
-</p>
+## Current private build
 
-## Working Principles
+**Evolith Town** is an AI learning-system prototype spanning assessment, generated courses, mentor and peer agents, growth memory, project workflows, and a React/Fastify/FastAPI service stack. I keep it separate from selected public work until an independently reproducible evaluation slice is ready.
 
-- Make the smallest useful system run before expanding the architecture.
-- Keep agent behavior visible through prompts, tools, traces, and evaluation notes.
-- Prefer typed contracts and reproducible demos over vague screenshots.
-- Write down assumptions so future collaborators can understand the system quickly.
+## Working standard
+
+- Commit the protocol, held-out population, and policy/data hashes before evaluation.
+- Compare against strong non-agent and oracle baselines, not only a hand-written demo.
+- Report every pre-specified cell, negative result, runtime, limitation, and confidence interval.
+- Separate sampled learning data from exact or held-out evaluation.
+- Publish code, raw rows or traces, CI, checksums, and a versioned release.
 
