@@ -68,7 +68,7 @@ A shape-constrained probability-factor benchmark on Polymarket threshold ladders
 | Holdout result | on **597 events across 14 unseen UTC days**, PAV reduced 30-minute event-macro Brier loss **0.08587 → 0.06251: −27.20%** |
 | Uncertainty | paired 10,000-resample UTC-day/event bootstrap 95% CI for the absolute Brier reduction: **[0.02137, 0.02559]** |
 | Structural result | **1,596 → 0** monotonicity-violation edges; Bitcoin and Ethereum subgroup reductions were both positive |
-| Reproduction | `make verify-api-release`; **371 tests**, **93.19% coverage**; Linux/macOS result JSON normalized for deterministic verification |
+| Reproduction | `make verify-api-release`; **371 tests**, **93%+ coverage** on macOS/Linux; cross-platform result JSON normalized for deterministic verification |
 
 [Result card](https://github.com/bihraint-oss/event-factor-bench/blob/v0.2.0/RESULTS.md) · [public dataset](https://github.com/bihraint-oss/event-factor-bench/releases/tag/v0.2.0) · [benchmark card](https://github.com/bihraint-oss/event-factor-bench/blob/v0.2.0/BENCHMARK_CARD.md) · [reporting limits](https://github.com/bihraint-oss/event-factor-bench/blob/v0.2.0/CLAIM_GATE.md)
 
