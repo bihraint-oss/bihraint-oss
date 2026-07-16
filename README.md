@@ -53,11 +53,28 @@ A transactional tool-agent runtime benchmark for unknown outcomes, partial commi
 
 The forced fault cells are deterministic coverage challenges, so the zero-width interval is not a production-reliability interval. `crash-consistent` is a benchmark-local predicate for this POSIX/SQLite matrix, not a general exactly-once claim.
 
-## Research pipeline
+### [EventFactorBench](https://github.com/bihraint-oss/event-factor-bench)
 
-- **EventAlpha** — prospective Polymarket probability forecasting with event-time/ingest-time provenance, market-midpoint baselines, calibration, and cost-aware paper execution. No historical execution claim until a forward dataset is frozen.
+[![CI](https://github.com/bihraint-oss/event-factor-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/bihraint-oss/event-factor-bench/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/bihraint-oss/event-factor-bench)](https://github.com/bihraint-oss/event-factor-bench/releases/tag/v0.2.0)
 
-This remains a research direction, not a finished result claim. It becomes selected work only after its evaluation gate passes.
+A shape-constrained probability-factor benchmark on Polymarket threshold ladders, with a public snapshot, chronological holdout, calibrated baselines, dependence-aware inference, and cross-platform deterministic verification.
+
+| Evidence | v0.2.0 |
+| --- | --- |
+| Domain | prediction markets × statistical calibration × shape-constrained factors × reproducible data engineering |
+| Public snapshot | **67,156 rows**, **1,877 events**, **33,784 markets**, 43 UTC days; exact data and collector-provenance hashes published |
+| Baselines | raw CLOB reference, label-free PAV, event-balanced Platt, event-balanced beta, beta + PAV |
+| Holdout result | on **597 events across 14 unseen UTC days**, PAV reduced 30-minute event-macro Brier loss **0.08587 → 0.06251: −27.20%** |
+| Uncertainty | paired 10,000-resample UTC-day/event bootstrap 95% CI for the absolute Brier reduction: **[0.02137, 0.02559]** |
+| Structural result | **1,596 → 0** monotonicity-violation edges; Bitcoin and Ethereum subgroup reductions were both positive |
+| Reproduction | `make verify-api-release`; **371 tests**, **93.19% coverage**; Linux/macOS result JSON normalized for deterministic verification |
+
+[Result card](https://github.com/bihraint-oss/event-factor-bench/blob/v0.2.0/RESULTS.md) · [public dataset](https://github.com/bihraint-oss/event-factor-bench/releases/tag/v0.2.0) · [benchmark card](https://github.com/bihraint-oss/event-factor-bench/blob/v0.2.0/BENCHMARK_CARD.md) · [reporting limits](https://github.com/bihraint-oss/event-factor-bench/blob/v0.2.0/CLAIM_GATE.md)
+
+![Holdout event-macro Brier loss](https://raw.githubusercontent.com/bihraint-oss/event-factor-bench/v0.2.0/results/gamma_snapshot_v0.2/holdout_brier.svg)
+
+Outcomes are retrospective terminal Gamma `outcomePrices` labels, not independently verified Polygon payouts. The benchmark measures probability quality—not realized P&L, tradable alpha, fills, fees, slippage, latency, or market impact.
 
 ## Current private build
 
